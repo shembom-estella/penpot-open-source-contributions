@@ -1,4 +1,4 @@
-# Penpot – Open source contributions
+# Penpot – web – app
 
 ## About Penpot
 
